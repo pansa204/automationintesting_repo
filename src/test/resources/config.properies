@@ -1,0 +1,28 @@
+# --- ENVIRONMENT SETTINGS ---
+base.url=https://automationintesting.com/selenium/testpage/
+environment=qa
+
+# --- BROWSER SETTINGS ---
+browser=chrome
+headless=false
+window.maximize=true
+
+# --- TIMEOUTS ---
+implicit.wait=0
+explicit.wait=10
+page.load.timeout=20
+
+# --- CREDENTIALS (tylko testowe!) ---
+username=test_user
+password=test_password
+
+# --- PATHS ---
+screenshots.path=./screenshots/
+downloads.path=./downloads/
+
+# --- SELENIUM GRID / REMOTE ---
+remote.enabled=false
+remote.url=http://localhost:4444/wd/hub
+
+# --- LOGGING ---
+log.level=INFO
